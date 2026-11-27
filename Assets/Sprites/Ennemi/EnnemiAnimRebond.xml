@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="EnnemiAnimRebond.png">
+	<!-- Created with Adobe Animate version 24.0.13.5 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EnnemiRebond0000" x="4" y="4" width="125" height="140" pivotX="1" pivotY="1"/>
+</TextureAtlas>

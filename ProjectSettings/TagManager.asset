@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Objet
+  - Projectile
+  - Mur
+  - Goutte3
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - TuilesBloc
+  - Objets
+  - Particules
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Fond
+    uniqueID: 3823906681
+    locked: 0
+  - name: Etoile
+    uniqueID: 1985580693
+    locked: 0
+  - name: Lune
+    uniqueID: 3909193053
+    locked: 0
+  - name: Chateau
+    uniqueID: 3038166615
+    locked: 0
+  - name: Nuage
+    uniqueID: 60525151
+    locked: 0
+  - name: Mur
+    uniqueID: 2583381141
+    locked: 0
+  - name: Interieur
+    uniqueID: 2108097153
+    locked: 0
+  - name: Tuiles
+    uniqueID: 266683019
+    locked: 0
+  - name: Objets
+    uniqueID: 3811675921
+    locked: 0
+  - name: Perso
+    uniqueID: 886307049
+    locked: 0
+  - name: UI
+    uniqueID: 2135291901
+    locked: 0
+  - name: Particules
+    uniqueID: 1390095173
+    locked: 0
+  m_RenderingLayers:
+  - Default

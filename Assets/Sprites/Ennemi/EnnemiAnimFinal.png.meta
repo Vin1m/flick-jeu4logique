@@ -1,0 +1,711 @@
+fileFormatVersion: 2
+guid: 7d48a210f31b24448ac1ada5889af9f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1584006911264170945
+    second: EnnemiAnimFinal_0
+  - first:
+      213: 2554224021646650891
+    second: EnnemiAnimFinal_1
+  - first:
+      213: -1925317868868810104
+    second: EnnemiAnimFinal_2
+  - first:
+      213: 4298007445258825994
+    second: EnnemiAnimFinal_3
+  - first:
+      213: 3765593918496134045
+    second: EnnemiAnimFinal_4
+  - first:
+      213: 4763468614133665389
+    second: EnnemiAnimFinal_5
+  - first:
+      213: 6833091284900406961
+    second: EnnemiAnimFinal_6
+  - first:
+      213: -7107121870442662309
+    second: EnnemiAnimFinal_7
+  - first:
+      213: 6781213018869794276
+    second: EnnemiAnimFinal_8
+  - first:
+      213: -3414147928102582872
+    second: EnnemiAnimFinal_9
+  - first:
+      213: 574166024570551034
+    second: EnnemiAnimFinal_10
+  - first:
+      213: 4780045049053319156
+    second: EnnemiAnimFinal_11
+  - first:
+      213: 3677263355996318196
+    second: EnnemiAnimFinal_12
+  - first:
+      213: -1844151937940849408
+    second: EnnemiAnimFinal_13
+  - first:
+      213: -3228698115788181919
+    second: EnnemiAnimFinal_14
+  - first:
+      213: 7678603059405568208
+    second: EnnemiAnimFinal_15
+  - first:
+      213: 5418386058970196970
+    second: EnnemiAnimFinal_16
+  - first:
+      213: 1167025731661953629
+    second: EnnemiAnimFinal_17
+  - first:
+      213: -4428561475830748760
+    second: EnnemiAnimFinal_18
+  - first:
+      213: -3328371126148931700
+    second: EnnemiAnimFinal_19
+  - first:
+      213: 2248999344084446811
+    second: EnnemiAnimFinal_20
+  - first:
+      213: -3662022627965814080
+    second: EnnemiAnimFinal_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10000
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 829
+        width: 118
+        height: 191
+      alignment: 9
+      pivot: {x: 0.39591184, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389ee88ab76ec884a9914be61618500e
+      internalID: -731376161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10001
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 828
+        width: 120
+        height: 192
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fa9e53740ec3804ca8f00a652a7e927
+      internalID: 572440165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10002
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 828
+        width: 123
+        height: 192
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3e2ba16b5698914fb1ca4e3664ce9d2
+      internalID: -101225020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10003
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 828
+        width: 125
+        height: 192
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68b8a7437a27bab4a8cd7dfcf506925e
+      internalID: -489108212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10004
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 827
+        width: 127
+        height: 193
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e46fb5a0e7330419e606f7a1d7563c
+      internalID: 322092722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10005
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 827
+        width: 130
+        height: 193
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27fb7d6740da094ebcb377fe9dd817b
+      internalID: -533768429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10006
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 829
+        width: 135
+        height: 191
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9319f2d053b3606448297c4c7a92e2bf
+      internalID: -1586877405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10007
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 635
+        width: 124
+        height: 188
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5a763ab12a1d24e915a5f85b105b42
+      internalID: 824497566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10008
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 638
+        width: 116
+        height: 185
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357e9202f6aa0834380eb9f3ddc2bccc
+      internalID: 461971810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10009
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 638
+        width: 107
+        height: 185
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a69448d0e37aff94986209fc4945770c
+      internalID: -298731531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10010
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 636
+        width: 97
+        height: 188
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f789e158e6eccd04388f5818dd036531
+      internalID: 209351791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10011
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 634
+        width: 101
+        height: 189
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4149ae886cdacd4c9f6cd8ae7364b9f
+      internalID: -250117082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10012
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 631
+        width: 106
+        height: 192
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c68cbc06a4ce644ea694954a550081c
+      internalID: -365980690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10013
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 631
+        width: 97
+        height: 192
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d189493160c0b4d898cc716d0138df
+      internalID: -35175975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10014
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 630
+        width: 97
+        height: 193
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4070582e5d94ade4e96a9e77a2c0046d
+      internalID: 1597374589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10015
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 630
+        width: 102
+        height: 193
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a29c49db5e7d241a9f6ce88b0366f9
+      internalID: -1325643858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10016
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 432
+        width: 115
+        height: 194
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43e847994b91804a94d74d69e617085
+      internalID: 35567377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10017
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 432
+        width: 127
+        height: 194
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21db382e34d57542be1ab5b53dfc525
+      internalID: -396879664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10018
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 433
+        width: 138
+        height: 193
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d92dd69064bf5742933591b8e0a5056
+      internalID: 1454915473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10019
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 434
+        width: 119
+        height: 192
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22df8fd267e7ed94ebbaddd9b9e48a10
+      internalID: -6293279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10020
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 437
+        width: 116
+        height: 189
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c1b76ad8b9821469b775bd297079ab
+      internalID: -1648185499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence Ennemi 10021
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 442
+        width: 113
+        height: 184
+      alignment: 9
+      pivot: {x: 0.3959118, y: 0.3188501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9730e5be07902c42b34f9054cfbe883
+      internalID: -878542142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e3b03376295c9444191cb7105ba76acd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnnemiAnimFinal_0: -1584006911264170945
+      EnnemiAnimFinal_1: 2554224021646650891
+      EnnemiAnimFinal_10: 574166024570551034
+      EnnemiAnimFinal_11: 4780045049053319156
+      EnnemiAnimFinal_12: 3677263355996318196
+      EnnemiAnimFinal_13: -1844151937940849408
+      EnnemiAnimFinal_14: -3228698115788181919
+      EnnemiAnimFinal_15: 7678603059405568208
+      EnnemiAnimFinal_16: 5418386058970196970
+      EnnemiAnimFinal_17: 1167025731661953629
+      EnnemiAnimFinal_18: -4428561475830748760
+      EnnemiAnimFinal_19: -3328371126148931700
+      EnnemiAnimFinal_2: -1925317868868810104
+      EnnemiAnimFinal_20: 2248999344084446811
+      EnnemiAnimFinal_21: -3662022627965814080
+      EnnemiAnimFinal_3: 4298007445258825994
+      EnnemiAnimFinal_4: 3765593918496134045
+      EnnemiAnimFinal_5: 4763468614133665389
+      EnnemiAnimFinal_6: 6833091284900406961
+      EnnemiAnimFinal_7: -7107121870442662309
+      EnnemiAnimFinal_8: 6781213018869794276
+      EnnemiAnimFinal_9: -3414147928102582872
+      Occurrence Ennemi 10000: -731376161
+      Occurrence Ennemi 10001: 572440165
+      Occurrence Ennemi 10002: -101225020
+      Occurrence Ennemi 10003: -489108212
+      Occurrence Ennemi 10004: 322092722
+      Occurrence Ennemi 10005: -533768429
+      Occurrence Ennemi 10006: -1586877405
+      Occurrence Ennemi 10007: 824497566
+      Occurrence Ennemi 10008: 461971810
+      Occurrence Ennemi 10009: -298731531
+      Occurrence Ennemi 10010: 209351791
+      Occurrence Ennemi 10011: -250117082
+      Occurrence Ennemi 10012: -365980690
+      Occurrence Ennemi 10013: -35175975
+      Occurrence Ennemi 10014: 1597374589
+      Occurrence Ennemi 10015: -1325643858
+      Occurrence Ennemi 10016: 35567377
+      Occurrence Ennemi 10017: -396879664
+      Occurrence Ennemi 10018: 1454915473
+      Occurrence Ennemi 10019: -6293279
+      Occurrence Ennemi 10020: -1648185499
+      Occurrence Ennemi 10021: -878542142
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

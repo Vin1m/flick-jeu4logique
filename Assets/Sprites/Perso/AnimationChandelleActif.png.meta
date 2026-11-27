@@ -1,0 +1,591 @@
+fileFormatVersion: 2
+guid: 110dfac395f289745829a74283b60e9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -416010889915631424
+    second: AnimationChandelleActif_0
+  - first:
+      213: 6577637831509752270
+    second: AnimationChandelleActif_1
+  - first:
+      213: 16414069158727442
+    second: AnimationChandelleActif_2
+  - first:
+      213: -8193238119779926161
+    second: AnimationChandelleActif_3
+  - first:
+      213: -8430077712109526218
+    second: AnimationChandelleActif_4
+  - first:
+      213: -233719719609664842
+    second: AnimationChandelleActif_5
+  - first:
+      213: 5411727746020989121
+    second: AnimationChandelleActif_6
+  - first:
+      213: 1074847249184287411
+    second: AnimationChandelleActif_7
+  - first:
+      213: 826588462902581805
+    second: AnimationChandelleActif_8
+  - first:
+      213: 742279652602222860
+    second: AnimationChandelleActif_9
+  - first:
+      213: -8165945285648996174
+    second: AnimationChandelleActif_10
+  - first:
+      213: -61949732849673279
+    second: AnimationChandelleActif_11
+  - first:
+      213: 1581812642162718163
+    second: AnimationChandelleActif_12
+  - first:
+      213: -5732486293521690258
+    second: AnimationChandelleActif_13
+  - first:
+      213: -8948446053051593985
+    second: AnimationChandelleActif_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10000
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 391
+        width: 82
+        height: 117
+      alignment: 9
+      pivot: {x: 0.47926828, y: 0.9094017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 034fa604577b57a41994308e8193ce24
+      internalID: 642417672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10001
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 391
+        width: 82
+        height: 117
+      alignment: 9
+      pivot: {x: 0.47926828, y: 0.9094017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb4899cbcff0c74429d85535a6c4dbda
+      internalID: 513003882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10002
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 391
+        width: 82
+        height: 117
+      alignment: 9
+      pivot: {x: 0.47926828, y: 0.9094017}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a972d621a3e2b5449a82ed95d99e74c1
+      internalID: 1946276336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10003
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 395
+        width: 77
+        height: 113
+      alignment: 9
+      pivot: {x: 0.49740258, y: 0.9061947}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439bab0e7091c144abd8c278b21f87bb
+      internalID: -494173198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10004
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 395
+        width: 77
+        height: 113
+      alignment: 9
+      pivot: {x: 0.49740258, y: 0.8707965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac353ffede50718448012ca18e9febd6
+      internalID: 1397411795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10005
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 395
+        width: 77
+        height: 113
+      alignment: 9
+      pivot: {x: 0.49740258, y: 0.8442478}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a226eafb48f2ea540ab6a53f0ceea581
+      internalID: -280544330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10006
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 384
+        width: 83
+        height: 124
+      alignment: 9
+      pivot: {x: 0.50963855, y: 0.82580644}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93190f7777d6cae448a717e1f66bdfdb
+      internalID: -1190901255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10007
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 255
+        width: 82
+        height: 125
+      alignment: 9
+      pivot: {x: 0.50365853, y: 0.7952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74f684481c6fad14b8bc3073c8058aad
+      internalID: -782259255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10008
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 255
+        width: 81
+        height: 125
+      alignment: 9
+      pivot: {x: 0.49753085, y: 0.7712}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b126583373aa6d540baa16fe618b958d
+      internalID: -16449522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10009
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 244
+        width: 85
+        height: 136
+      alignment: 9
+      pivot: {x: 0.49764705, y: 0.76029414}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d8cbac198d02404585dc6b3c1b473cb
+      internalID: -912173244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10010
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 243
+        width: 83
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49759036, y: 0.740146}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ac4928e1d437d40b5f6793558314d5
+      internalID: -852349514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10011
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 241
+        width: 82
+        height: 139
+      alignment: 9
+      pivot: {x: 0.47926828, y: 0.7223022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdb4e8bbf84b1941973bd442efce03f
+      internalID: -701915916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10012
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 93
+        width: 92
+        height: 144
+      alignment: 9
+      pivot: {x: 0.4923913, y: 0.7111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9d543d7efdb9854c9d840e22997f33b
+      internalID: -885849591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10013
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 90
+        width: 92
+        height: 147
+      alignment: 9
+      pivot: {x: 0.48152173, y: 0.69659865}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1477a71428c452d47a4aefb97eb01b01
+      internalID: 167269171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10014
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 87
+        width: 95
+        height: 150
+      alignment: 9
+      pivot: {x: 0.4873684, y: 0.68266666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d75d48d1b611f53479a1cd9dab152a97
+      internalID: -1698827837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10015
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 88
+        width: 93
+        height: 149
+      alignment: 9
+      pivot: {x: 0.5193548, y: 0.6604027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15590b0b2d8c6fa4ca1a4fbe95e59d78
+      internalID: 121963450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10016
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 88
+        width: 93
+        height: 149
+      alignment: 9
+      pivot: {x: 0.5193548, y: 0.6604027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459f7a761111c054580bf3fd27c4a6f0
+      internalID: -1247939786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Occurrence PersoAnim 10017
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 88
+        width: 93
+        height: 149
+      alignment: 9
+      pivot: {x: 0.5193548, y: 0.6604027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc126deeca15d8d46b6d4a3fb950463b
+      internalID: 969629030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7fe69d358a07f154a9ff4dcc0c1cbae0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AnimationChandelleActif_0: -416010889915631424
+      AnimationChandelleActif_1: 6577637831509752270
+      AnimationChandelleActif_10: -8165945285648996174
+      AnimationChandelleActif_11: -61949732849673279
+      AnimationChandelleActif_12: 1581812642162718163
+      AnimationChandelleActif_13: -5732486293521690258
+      AnimationChandelleActif_14: -8948446053051593985
+      AnimationChandelleActif_2: 16414069158727442
+      AnimationChandelleActif_3: -8193238119779926161
+      AnimationChandelleActif_4: -8430077712109526218
+      AnimationChandelleActif_5: -233719719609664842
+      AnimationChandelleActif_6: 5411727746020989121
+      AnimationChandelleActif_7: 1074847249184287411
+      AnimationChandelleActif_8: 826588462902581805
+      AnimationChandelleActif_9: 742279652602222860
+      Occurrence PersoAnim 10000: 642417672
+      Occurrence PersoAnim 10001: 513003882
+      Occurrence PersoAnim 10002: 1946276336
+      Occurrence PersoAnim 10003: -494173198
+      Occurrence PersoAnim 10004: 1397411795
+      Occurrence PersoAnim 10005: -280544330
+      Occurrence PersoAnim 10006: -1190901255
+      Occurrence PersoAnim 10007: -782259255
+      Occurrence PersoAnim 10008: -16449522
+      Occurrence PersoAnim 10009: -912173244
+      Occurrence PersoAnim 10010: -852349514
+      Occurrence PersoAnim 10011: -701915916
+      Occurrence PersoAnim 10012: -885849591
+      Occurrence PersoAnim 10013: 167269171
+      Occurrence PersoAnim 10014: -1698827837
+      Occurrence PersoAnim 10015: 121963450
+      Occurrence PersoAnim 10016: -1247939786
+      Occurrence PersoAnim 10017: 969629030
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

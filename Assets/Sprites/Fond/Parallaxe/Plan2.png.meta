@@ -1,0 +1,5083 @@
+fileFormatVersion: 2
+guid: 4407cc3aaa36b1442bb95adb5e330aaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8009709468034046896
+    second: Plan2_0
+  - first:
+      213: -737509125253044472
+    second: Plan2_1
+  - first:
+      213: 2215479443088447433
+    second: Plan2_2
+  - first:
+      213: 6709754492619735277
+    second: Plan2_3
+  - first:
+      213: -3387163277505864965
+    second: Plan2_4
+  - first:
+      213: 8100762947336928795
+    second: Plan2_5
+  - first:
+      213: -5677597197518210291
+    second: Plan2_6
+  - first:
+      213: 3573139892952651644
+    second: Plan2_7
+  - first:
+      213: -9153597732825207316
+    second: Plan2_8
+  - first:
+      213: -6254459584658284691
+    second: Plan2_9
+  - first:
+      213: 7653508686618923406
+    second: Plan2_10
+  - first:
+      213: 8538768810692509973
+    second: Plan2_11
+  - first:
+      213: -8828293810712304209
+    second: Plan2_12
+  - first:
+      213: -6529739287453096094
+    second: Plan2_13
+  - first:
+      213: -2815932648750510751
+    second: Plan2_14
+  - first:
+      213: -3298278033402029900
+    second: Plan2_15
+  - first:
+      213: -7299265952282334719
+    second: Plan2_16
+  - first:
+      213: -8264115388798625101
+    second: Plan2_17
+  - first:
+      213: 1540923729113765356
+    second: Plan2_18
+  - first:
+      213: -2732173925499791112
+    second: Plan2_19
+  - first:
+      213: -1904579078848442155
+    second: Plan2_20
+  - first:
+      213: 5866380648816442376
+    second: Plan2_21
+  - first:
+      213: -2973786084955790633
+    second: Plan2_22
+  - first:
+      213: 6957789668355501066
+    second: Plan2_23
+  - first:
+      213: -5167319857297363686
+    second: Plan2_24
+  - first:
+      213: 4251254323656651964
+    second: Plan2_25
+  - first:
+      213: 1511457381961421235
+    second: Plan2_26
+  - first:
+      213: -7837924383781250492
+    second: Plan2_27
+  - first:
+      213: -4577610769218319926
+    second: Plan2_28
+  - first:
+      213: -2996025773095636163
+    second: Plan2_29
+  - first:
+      213: -412692860291978599
+    second: Plan2_30
+  - first:
+      213: 4201714200954383028
+    second: Plan2_31
+  - first:
+      213: 763510191617766337
+    second: Plan2_32
+  - first:
+      213: -4018552109602217244
+    second: Plan2_33
+  - first:
+      213: 2665090283498428730
+    second: Plan2_34
+  - first:
+      213: -1412968067874927472
+    second: Plan2_35
+  - first:
+      213: 2830238476210978036
+    second: Plan2_36
+  - first:
+      213: -7872476903607584225
+    second: Plan2_37
+  - first:
+      213: -3946654931720637602
+    second: Plan2_38
+  - first:
+      213: 2904182862499698652
+    second: Plan2_39
+  - first:
+      213: 7209131219208247220
+    second: Plan2_40
+  - first:
+      213: 1663515917349228291
+    second: Plan2_41
+  - first:
+      213: -3159377685641937296
+    second: Plan2_42
+  - first:
+      213: -2754270522395243175
+    second: Plan2_43
+  - first:
+      213: 645494972707401668
+    second: Plan2_44
+  - first:
+      213: 6315348175567655207
+    second: Plan2_45
+  - first:
+      213: -116839406452520158
+    second: Plan2_46
+  - first:
+      213: -157386305465686152
+    second: Plan2_47
+  - first:
+      213: 371221383591199375
+    second: Plan2_48
+  - first:
+      213: -856220211376020445
+    second: Plan2_49
+  - first:
+      213: 7939179449066706879
+    second: Plan2_50
+  - first:
+      213: 6810792158313225707
+    second: Plan2_51
+  - first:
+      213: 9145855046584045756
+    second: Plan2_52
+  - first:
+      213: 3391648639597060578
+    second: Plan2_53
+  - first:
+      213: 3789696831500796138
+    second: Plan2_54
+  - first:
+      213: -1374019771097969333
+    second: Plan2_55
+  - first:
+      213: -2715057348246658598
+    second: Plan2_56
+  - first:
+      213: -5722263487455402216
+    second: Plan2_57
+  - first:
+      213: 7474663261362886764
+    second: Plan2_58
+  - first:
+      213: -7315571326448511901
+    second: Plan2_59
+  - first:
+      213: 2731474181003058711
+    second: Plan2_60
+  - first:
+      213: 3402417708533622434
+    second: Plan2_61
+  - first:
+      213: 1141880889200225900
+    second: Plan2_62
+  - first:
+      213: -7573653306322513036
+    second: Plan2_63
+  - first:
+      213: 4771292095672190790
+    second: Plan2_64
+  - first:
+      213: -7288123426145358121
+    second: Plan2_65
+  - first:
+      213: -7161609916193329346
+    second: Plan2_66
+  - first:
+      213: 3158053444744319355
+    second: Plan2_67
+  - first:
+      213: 1358653578377992884
+    second: Plan2_68
+  - first:
+      213: 6186590286880167287
+    second: Plan2_69
+  - first:
+      213: 6167959429426636309
+    second: Plan2_70
+  - first:
+      213: -6041836706039058731
+    second: Plan2_71
+  - first:
+      213: 6897650830601435538
+    second: Plan2_72
+  - first:
+      213: 7677495659083269186
+    second: Plan2_73
+  - first:
+      213: 7999970854603564398
+    second: Plan2_74
+  - first:
+      213: 837809344639126639
+    second: Plan2_75
+  - first:
+      213: 7463315987940267360
+    second: Plan2_76
+  - first:
+      213: 1114605690455341718
+    second: Plan2_77
+  - first:
+      213: -2987216325889163453
+    second: Plan2_78
+  - first:
+      213: -7824375787722898243
+    second: Plan2_79
+  - first:
+      213: -4601873614599363394
+    second: Plan2_80
+  - first:
+      213: 1396628133727379277
+    second: Plan2_81
+  - first:
+      213: 9131774917897274867
+    second: Plan2_82
+  - first:
+      213: 3241850985575997347
+    second: Plan2_83
+  - first:
+      213: 6446648286830318937
+    second: Plan2_84
+  - first:
+      213: -9185903063942927498
+    second: Plan2_85
+  - first:
+      213: -2031394377555999037
+    second: Plan2_86
+  - first:
+      213: 5359146966722348116
+    second: Plan2_87
+  - first:
+      213: -1668337129749715822
+    second: Plan2_88
+  - first:
+      213: -8345871660747956267
+    second: Plan2_89
+  - first:
+      213: -5273430505886842309
+    second: Plan2_90
+  - first:
+      213: -5508704294442979501
+    second: Plan2_91
+  - first:
+      213: -3137810088525394043
+    second: Plan2_92
+  - first:
+      213: 5545602955801420841
+    second: Plan2_93
+  - first:
+      213: -3795056662056264675
+    second: Plan2_94
+  - first:
+      213: 5077071402537061445
+    second: Plan2_95
+  - first:
+      213: -1416159824232343278
+    second: Plan2_96
+  - first:
+      213: 5590167596230231405
+    second: Plan2_97
+  - first:
+      213: -2731388039871303474
+    second: Plan2_98
+  - first:
+      213: -8610764584683740338
+    second: Plan2_99
+  - first:
+      213: 127807667118237527
+    second: Plan2_100
+  - first:
+      213: 2308180485347308282
+    second: Plan2_101
+  - first:
+      213: -7407178808976330567
+    second: Plan2_102
+  - first:
+      213: -5437870362593695913
+    second: Plan2_103
+  - first:
+      213: -415958913614526312
+    second: Plan2_104
+  - first:
+      213: -6478277821346715137
+    second: Plan2_105
+  - first:
+      213: 2028487449307285026
+    second: Plan2_106
+  - first:
+      213: -2225130792666276957
+    second: Plan2_107
+  - first:
+      213: -4105635783046493215
+    second: Plan2_108
+  - first:
+      213: -4061546066055634906
+    second: Plan2_109
+  - first:
+      213: -4127832562572933103
+    second: Plan2_110
+  - first:
+      213: -4264792779761184233
+    second: Plan2_111
+  - first:
+      213: -1030290532138271522
+    second: Plan2_112
+  - first:
+      213: 8543123885568299414
+    second: Plan2_113
+  - first:
+      213: 2694175071489709175
+    second: Plan2_114
+  - first:
+      213: 369884869086998255
+    second: Plan2_115
+  - first:
+      213: 6793893710964189387
+    second: Plan2_116
+  - first:
+      213: 7801416503762516250
+    second: Plan2_117
+  - first:
+      213: -2250169335842118809
+    second: Plan2_118
+  - first:
+      213: -4304649114150240698
+    second: Plan2_119
+  - first:
+      213: 100656345360362701
+    second: Plan2_120
+  - first:
+      213: -4280671769077156835
+    second: Plan2_121
+  - first:
+      213: -1231671929961541476
+    second: Plan2_122
+  - first:
+      213: 7650607159121048658
+    second: Plan2_123
+  - first:
+      213: 7154040674432062309
+    second: Plan2_124
+  - first:
+      213: 3783406784896393814
+    second: Plan2_125
+  - first:
+      213: 6397237122648781000
+    second: Plan2_126
+  - first:
+      213: -7897249253687038530
+    second: Plan2_127
+  - first:
+      213: 373570565641022391
+    second: Plan2_128
+  - first:
+      213: -3570779729598849917
+    second: Plan2_129
+  - first:
+      213: -8788398226267786060
+    second: Plan2_130
+  - first:
+      213: 382624935315309089
+    second: Plan2_131
+  - first:
+      213: -4709718716552043393
+    second: Plan2_132
+  - first:
+      213: -4770080560045268758
+    second: Plan2_133
+  - first:
+      213: -6683714522558505545
+    second: Plan2_134
+  - first:
+      213: -4122559646802086103
+    second: Plan2_135
+  - first:
+      213: 6023340158809353329
+    second: Plan2_136
+  - first:
+      213: 7632080225549991618
+    second: Plan2_137
+  - first:
+      213: 360537989335977012
+    second: Plan2_138
+  - first:
+      213: -3899694574084336398
+    second: Plan2_139
+  - first:
+      213: -6108851832484891774
+    second: Plan2_140
+  - first:
+      213: -618145835656619100
+    second: Plan2_141
+  - first:
+      213: -7076053497495069441
+    second: Plan2_142
+  - first:
+      213: -2126955286104147494
+    second: Plan2_143
+  - first:
+      213: -2705904142925719011
+    second: Plan2_144
+  - first:
+      213: 8032671857898013610
+    second: Plan2_145
+  - first:
+      213: -6685776823038612256
+    second: Plan2_146
+  - first:
+      213: -2883628691643336497
+    second: Plan2_147
+  - first:
+      213: -3181504465528703723
+    second: Plan2_148
+  - first:
+      213: -5341381385251031519
+    second: Plan2_149
+  - first:
+      213: -106634685377198196
+    second: Plan2_150
+  - first:
+      213: -4407290850298866250
+    second: Plan2_151
+  - first:
+      213: -450087994108924898
+    second: Plan2_152
+  - first:
+      213: 3906844346975384378
+    second: Plan2_153
+  - first:
+      213: -5139775612276233428
+    second: Plan2_154
+  - first:
+      213: 1143025154792195107
+    second: Plan2_155
+  - first:
+      213: -7297856756676977717
+    second: Plan2_156
+  - first:
+      213: -6941818419638992266
+    second: Plan2_157
+  - first:
+      213: 1620148803876581616
+    second: Plan2_158
+  - first:
+      213: 7162576685343670536
+    second: Plan2_159
+  - first:
+      213: -999931299861184287
+    second: Plan2_160
+  - first:
+      213: -5417015857698891898
+    second: Plan2_161
+  - first:
+      213: 1378236197661008842
+    second: Plan2_162
+  - first:
+      213: 1805773303829445508
+    second: Plan2_163
+  - first:
+      213: 7469946373053270325
+    second: Plan2_164
+  - first:
+      213: 2291247804968062755
+    second: Plan2_165
+  - first:
+      213: -172012990370895910
+    second: Plan2_166
+  - first:
+      213: 277052935255058967
+    second: Plan2_167
+  - first:
+      213: -4380103735444607242
+    second: Plan2_168
+  - first:
+      213: -3935513219192393782
+    second: Plan2_169
+  - first:
+      213: 3496021366134112391
+    second: Plan2_170
+  - first:
+      213: -4402218873744678140
+    second: Plan2_171
+  - first:
+      213: 5824783854946430603
+    second: Plan2_172
+  - first:
+      213: 8460786026710515156
+    second: Plan2_173
+  - first:
+      213: 333784258929730571
+    second: Plan2_174
+  - first:
+      213: -9025290370451057015
+    second: Plan2_175
+  - first:
+      213: -8523546803898905163
+    second: Plan2_176
+  - first:
+      213: 4771497404621577235
+    second: Plan2_177
+  - first:
+      213: -8137956628825872702
+    second: Plan2_178
+  - first:
+      213: 5623209862069087407
+    second: Plan2_179
+  - first:
+      213: 2852808249209365656
+    second: Plan2_180
+  - first:
+      213: 431265352016209304
+    second: Plan2_181
+  - first:
+      213: -3645299754275928651
+    second: Plan2_182
+  - first:
+      213: 1216431276242969836
+    second: Plan2_183
+  - first:
+      213: 3813654415036703140
+    second: Plan2_184
+  - first:
+      213: -4444627847411752417
+    second: Plan2_185
+  - first:
+      213: -2593786743783076880
+    second: Plan2_186
+  - first:
+      213: -1354639277206570649
+    second: Plan2_187
+  - first:
+      213: 829195590154047372
+    second: Plan2_188
+  - first:
+      213: 8790430354752552828
+    second: Plan2_189
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plan2_0
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1884
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb904ce254382f60800000000000000
+      internalID: 8009709468034046896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_1
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1884
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807eeaaab57d3c5f0800000000000000
+      internalID: -737509125253044472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_2
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1872
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7977cb0d6febe10800000000000000
+      internalID: 2215479443088447433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_3
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 1872
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de04ea64926dd1d50800000000000000
+      internalID: 6709754492619735277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_4
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1852
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfad300f1f06ef0d0800000000000000
+      internalID: -3387163277505864965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_5
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1859
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ef9ad1bf0bb6070800000000000000
+      internalID: 8100762947336928795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_6
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 1855
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b7c281e6f1531b0800000000000000
+      internalID: -5677597197518210291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_7
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 1867
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7758342dc7569130800000000000000
+      internalID: 3573139892952651644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_8
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 1867
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cede12e1c53e7f080800000000000000
+      internalID: -9153597732825207316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_9
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1831
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fd7623522b339a0800000000000000
+      internalID: -6254459584658284691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_10
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1831
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e819947b999b63a60800000000000000
+      internalID: 7653508686618923406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_11
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 1843
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51103843efccf7670800000000000000
+      internalID: 8538768810692509973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_12
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 1839
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5a6bfad899b7580800000000000000
+      internalID: -8828293810712304209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_13
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1815
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267227fc6b4b165a0800000000000000
+      internalID: -6529739287453096094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_14
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 1815
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d0dc7ec2ccbe8d0800000000000000
+      internalID: -2815932648750510751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_15
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1802
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b819988a992a32d0800000000000000
+      internalID: -3298278033402029900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_16
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1807
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aab112a4cc3ba90800000000000000
+      internalID: -7299265952282334719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_17
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1807
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba91dbc6d6ff4d80800000000000000
+      internalID: -8264115388798625101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_18
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1802
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5dbcba7f5726510800000000000000
+      internalID: 1540923729113765356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_19
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 1807
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8100a5a4e551ad0800000000000000
+      internalID: -2732173925499791112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_20
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 1802
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0199e2b639195e0800000000000000
+      internalID: -1904579078848442155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_21
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 1802
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cfde16e12996150800000000000000
+      internalID: 5866380648816442376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_22
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1778
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2e530cf4dfab6d0800000000000000
+      internalID: -2973786084955790633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_23
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1783
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c6634e6d80f8060800000000000000
+      internalID: 6957789668355501066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_24
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 1790
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1de7f8a7fdf948b0800000000000000
+      internalID: -5167319857297363686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_25
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 1790
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4f563884d7ffa30800000000000000
+      internalID: 4251254323656651964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_26
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1740
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1d3f81b76c9f410800000000000000
+      internalID: 1511457381961421235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_27
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 1740
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a9850dc491a3390800000000000000
+      internalID: -7837924383781250492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_28
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 1753
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac94db4324f0970c0800000000000000
+      internalID: -4577610769218319926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_29
+      rect:
+        serializedVersion: 2
+        x: 2029
+        y: 1753
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3338b8de6afb66d0800000000000000
+      internalID: -2996025773095636163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_30
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1753
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ae4f4b702d54af0800000000000000
+      internalID: -412692860291978599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_31
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1753
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baa99bddcc7f4a30800000000000000
+      internalID: 4201714200954383028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_32
+      rect:
+        serializedVersion: 2
+        x: 2538
+        y: 1753
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c374c95978889a00800000000000000
+      internalID: 763510191617766337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_33
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 1753
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e263c3c52c3b38c0800000000000000
+      internalID: -4018552109602217244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_34
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1733
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39d44a1e7d4cf420800000000000000
+      internalID: 2665090283498428730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_35
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 1720
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c485b4701246ce0800000000000000
+      internalID: -1412968067874927472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_36
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 1725
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcb23c16e6074720800000000000000
+      internalID: 2830238476210978036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_37
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1703
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ab00267f75fb290800000000000000
+      internalID: -7872476903607584225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_38
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1703
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e537fb7ff3aaa39c0800000000000000
+      internalID: -3946654931720637602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_39
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 1716
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7521a2deabd4820800000000000000
+      internalID: 2904182862499698652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_40
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 1716
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b71614f5aafb0460800000000000000
+      internalID: 7209131219208247220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_41
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 1716
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f0fc3c9eef51710800000000000000
+      internalID: 1663515917349228291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_42
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1699
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e3408ebb2a724d0800000000000000
+      internalID: -3159377685641937296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_43
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1688
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d4d497d8dd6c9d0800000000000000
+      internalID: -2754270522395243175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_44
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1688
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf6688f14245f800800000000000000
+      internalID: 645494972707401668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_45
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1688
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7211f9d94bf94a750800000000000000
+      internalID: 6315348175567655207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_46
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1688
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b41aacd27e06ef0800000000000000
+      internalID: -116839406452520158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_47
+      rect:
+        serializedVersion: 2
+        x: 2349
+        y: 1688
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877e4323df9d0ddf0800000000000000
+      internalID: -157386305465686152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_48
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 1699
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f828bfda1e7d62500800000000000000
+      internalID: 371221383591199375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_49
+      rect:
+        serializedVersion: 2
+        x: 2782
+        y: 1688
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3242c6311481e14f0800000000000000
+      internalID: -856220211376020445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_50
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1664
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7d3b535a1ad2e60800000000000000
+      internalID: 7939179449066706879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_51
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1664
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed9643026bc48e50800000000000000
+      internalID: 6810792158313225707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_52
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1664
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb01bd245ba9cee70800000000000000
+      internalID: 9145855046584045756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_53
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 1671
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1ae1ec77e811f20800000000000000
+      internalID: 3391648639597060578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_54
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1651
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae047088035b79430800000000000000
+      internalID: 3789696831500796138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_55
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1651
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d875d4c408eece0800000000000000
+      internalID: -1374019771097969333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_56
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1652
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1a1fc0abd225ad0800000000000000
+      internalID: -2715057348246658598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_57
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1651
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817680f0daf6690b0800000000000000
+      internalID: -5722263487455402216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_58
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1627
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68923d32a65bb760800000000000000
+      internalID: 7474663261362886764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_59
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1634
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364d00e53aed97a90800000000000000
+      internalID: -7315571326448511901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_60
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 1622
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e96dfab4528e520800000000000000
+      internalID: 2731474181003058711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_61
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 1630
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a625ae01e0d73f20800000000000000
+      internalID: 3402417708533622434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_62
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1609
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e26986e96c8df00800000000000000
+      internalID: 1141880889200225900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_63
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1606
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4731fa0e17af4e690800000000000000
+      internalID: -7573653306322513036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_64
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1606
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6478b22b1e8073240800000000000000
+      internalID: 4771292095672190790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_65
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 1618
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de2769ab526bda90800000000000000
+      internalID: -7288123426145358121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_66
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1601
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fa16d99b9dc9c90800000000000000
+      internalID: -7161609916193329346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_67
+      rect:
+        serializedVersion: 2
+        x: 2313
+        y: 1594
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b711fab30e8a3db20800000000000000
+      internalID: 3158053444744319355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_68
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 1589
+        width: 46
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba98082b38ead210800000000000000
+      internalID: 1358653578377992884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_69
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 1601
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775df54861f2bd550800000000000000
+      internalID: 6186590286880167287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_70
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1581
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516eefbfb6ef89550800000000000000
+      internalID: 6167959429426636309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_71
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1584
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de20a1e685172ca0800000000000000
+      internalID: -6041836706039058731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_72
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1581
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2993da692e069bf50800000000000000
+      internalID: 6897650830601435538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_73
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1582
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2440344ff91fb8a60800000000000000
+      internalID: 7677495659083269186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_74
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1565
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65af1a4b1b950f60800000000000000
+      internalID: 7999970854603564398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_75
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 1565
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cc7b8f82f70ab00800000000000000
+      internalID: 837809344639126639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_76
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1553
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0655ca34956039760800000000000000
+      internalID: 7463315987940267360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_77
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1557
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a383458ffd77f00800000000000000
+      internalID: 1114605690455341718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_78
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1557
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ff02c14964b86d0800000000000000
+      internalID: -2987216325889163453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_79
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 1557
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db40c972dab3a6390800000000000000
+      internalID: -7824375787722898243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_80
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 1553
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4ef8c445cd220c0800000000000000
+      internalID: -4601873614599363394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_81
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1533
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f132253e1d16310800000000000000
+      internalID: 1396628133727379277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_82
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1548
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5c616d7e49abe70800000000000000
+      internalID: 9131774917897274867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_83
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 1540
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afd10a9b4e5dfc20800000000000000
+      internalID: 3241850985575997347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_84
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 1540
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955d6680678177950800000000000000
+      internalID: 6446648286830318937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_85
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1528
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b628415dd158080800000000000000
+      internalID: -9185903063942927498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_86
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1529
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c68c0f83990fc3e0800000000000000
+      internalID: -2031394377555999037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_87
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1529
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4540992b5c38f5a40800000000000000
+      internalID: 5359146966722348116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_88
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 1516
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2946caf3830e8d8e0800000000000000
+      internalID: -1668337129749715822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_89
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 1490
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df5e1061f18d2c80800000000000000
+      internalID: -8345871660747956267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_90
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1503
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3208ec05e201d6b0800000000000000
+      internalID: -5273430505886842309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_91
+      rect:
+        serializedVersion: 2
+        x: 2260
+        y: 1503
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fae0d61a62d83b0800000000000000
+      internalID: -5508704294442979501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_92
+      rect:
+        serializedVersion: 2
+        x: 2658
+        y: 1503
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f8ecc69524474d0800000000000000
+      internalID: -3137810088525394043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_93
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1491
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92466e5a180f5fc40800000000000000
+      internalID: 5545602955801420841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_94
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1483
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c18aba210455bc0800000000000000
+      internalID: -3795056662056264675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_95
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1475
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c04878a81657640800000000000000
+      internalID: 5077071402537061445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_96
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 1471
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219937b942ac85ce0800000000000000
+      internalID: -1416159824232343278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_97
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 1475
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65c3309fc3449d40800000000000000
+      internalID: 5590167596230231405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_98
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 1466
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec078bb9c09281ad0800000000000000
+      internalID: -2731388039871303474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_99
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 1466
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4369656b3b608880800000000000000
+      internalID: -8610764584683740338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_100
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1449
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7576726656016c100800000000000000
+      internalID: 127807667118237527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_101
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1447
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af27d921ced480020800000000000000
+      internalID: 2308180485347308282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_102
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1438
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b03a2f3e1a643990800000000000000
+      internalID: -7407178808976330567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_103
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1438
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7576afe57bdc884b0800000000000000
+      internalID: -5437870362593695913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_104
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1438
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89849d862973a3af0800000000000000
+      internalID: -415958913614526312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_105
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1438
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9665615a88816a0800000000000000
+      internalID: -6478277821346715137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_106
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1438
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2268c477692a62c10800000000000000
+      internalID: 2028487449307285026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_107
+      rect:
+        serializedVersion: 2
+        x: 2349
+        y: 1438
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abd754555fbe11e0800000000000000
+      internalID: -2225130792666276957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_108
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 1449
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb8166020ad507c0800000000000000
+      internalID: -4105635783046493215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_109
+      rect:
+        serializedVersion: 2
+        x: 2782
+        y: 1438
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6206ed53f5d72a7c0800000000000000
+      internalID: -4061546066055634906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_110
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1414
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118cc8f872ef6b6c0800000000000000
+      internalID: -4127832562572933103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_111
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1414
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7121fa9009960d4c0800000000000000
+      internalID: -4264792779761184233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_112
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1425
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc3370483ca3b1f0800000000000000
+      internalID: -1030290532138271522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_113
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1414
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691147719e54f8670800000000000000
+      internalID: 8543123885568299414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_114
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 1421
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7745bd204f1a36520800000000000000
+      internalID: 2694175071489709175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_115
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 1421
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feee8b52458122500800000000000000
+      internalID: 369884869086998255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_116
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1397
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8e7c3a552c84e50800000000000000
+      internalID: 6793893710964189387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_117
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1401
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1972abf9f2344c60800000000000000
+      internalID: 7801416503762516250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_118
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1401
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76367a439eac5c0e0800000000000000
+      internalID: -2250169335842118809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_119
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1402
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64eff5c0070d244c0800000000000000
+      internalID: -4304649114150240698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_120
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1408
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcce79da96a956100800000000000000
+      internalID: 100656345360362701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_121
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1401
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14fc1cb4bff794c0800000000000000
+      internalID: -4280671769077156835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_122
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1378
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9092d6c7e838eee0800000000000000
+      internalID: -1231671929961541476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_123
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1378
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25478733daa6c2a60800000000000000
+      internalID: 7650607159121048658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_124
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1385
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5631834f612484360800000000000000
+      internalID: 7154040674432062309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_125
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 1385
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6526d8eec6c518430800000000000000
+      internalID: 3783406784896393814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_126
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 1381
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c03c6fd44d87c850800000000000000
+      internalID: 6397237122648781000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_127
+      rect:
+        serializedVersion: 2
+        x: 2446
+        y: 1372
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebde34b25a5576290800000000000000
+      internalID: -7897249253687038530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_128
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1347
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb239f33703f2500800000000000000
+      internalID: 373570565641022391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_129
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1345
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c581631ca027ec0800000000000000
+      internalID: -3570779729598849917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_130
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 1351
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4b2aa4066590680800000000000000
+      internalID: -8788398226267786060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_131
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1356
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1220da7f95b5f4500800000000000000
+      internalID: 382624935315309089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_132
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1356
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7428ebc7c7b3aeb0800000000000000
+      internalID: -4709718716552043393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_133
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 1351
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0618ce0054dcdb0800000000000000
+      internalID: -4770080560045268758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_134
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1335
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdd7c6bd0dae33a0800000000000000
+      internalID: -6683714522558505545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_135
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1338
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927700fe7d9b9c6c0800000000000000
+      internalID: -4122559646802086103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_136
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1332
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c2d2f16f3379350800000000000000
+      internalID: 6023340158809353329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_137
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1323
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ceb03557889ae960800000000000000
+      internalID: 7632080225549991618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_138
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1319
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c876e1463e00500800000000000000
+      internalID: 360537989335977012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_139
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1314
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f45f23427081e9c0800000000000000
+      internalID: -3899694574084336398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_140
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1319
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2837e3bdf9ff83ba0800000000000000
+      internalID: -6108851832484891774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_141
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 1306
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abdc4633a7eb67f0800000000000000
+      internalID: -618145835656619100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_142
+      rect:
+        serializedVersion: 2
+        x: 2235
+        y: 1314
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc5526a5decccd90800000000000000
+      internalID: -7076053497495069441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_143
+      rect:
+        serializedVersion: 2
+        x: 2371
+        y: 1306
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad97f96bf698b72e0800000000000000
+      internalID: -2126955286104147494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_144
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1298
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a97acb482b27ad0800000000000000
+      internalID: -2705904142925719011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_145
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1299
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3c94fee78c97f60800000000000000
+      internalID: 8032671857898013610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_146
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1298
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec6e37f6695733a0800000000000000
+      internalID: -6685776823038612256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_147
+      rect:
+        serializedVersion: 2
+        x: 2535
+        y: 1298
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8797aabfa4bf7d0800000000000000
+      internalID: -2883628691643336497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_148
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1262
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515b7d08b8609d3d0800000000000000
+      internalID: -3181504465528703723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_149
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1256
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1267a321ee99fd5b0800000000000000
+      internalID: -5341381385251031519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_150
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1256
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c874b519158258ef0800000000000000
+      internalID: -106634685377198196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_151
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 1269
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b55b1e825826d2c0800000000000000
+      internalID: -4407290850298866250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_152
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1269
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c2871aa57f0c9f0800000000000000
+      internalID: -450087994108924898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_153
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 1266
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33f536fb36e73630800000000000000
+      internalID: 3906844346975384378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_154
+      rect:
+        serializedVersion: 2
+        x: 2721
+        y: 1266
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b2f05ff49dba8b0800000000000000
+      internalID: -5139775612276233428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_155
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1246
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32489b08257dcdf00800000000000000
+      internalID: 1143025154792195107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_156
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 1241
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb959c02fdc8ba90800000000000000
+      internalID: -7297856756676977717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_157
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 1237
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672872a3de4b9af90800000000000000
+      internalID: -6941818419638992266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_158
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 1241
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f07652d0cceb7610800000000000000
+      internalID: 1620148803876581616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_159
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 1241
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801876edb85966360800000000000000
+      internalID: 7162576685343670536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_160
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 1232
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0caf7d7c78f12f0800000000000000
+      internalID: -999931299861184287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_161
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1220
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687133b27c4e2d4b0800000000000000
+      internalID: -5417015857698891898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_162
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1215
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac36b22058a702310800000000000000
+      internalID: 1378236197661008842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_163
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 1215
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b33af90456f0910800000000000000
+      internalID: 1805773303829445508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_164
+      rect:
+        serializedVersion: 2
+        x: 2588
+        y: 1229
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539ce0916a49aa760800000000000000
+      internalID: 7469946373053270325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_165
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1204
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fc3833db52ccf10800000000000000
+      internalID: 2291247804968062755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_166
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1204
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7a03cb813ec9df0800000000000000
+      internalID: -172012990370895910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_167
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1204
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a6bdd3d2a48d300800000000000000
+      internalID: 277052935255058967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_168
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1198
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe66710cdeb633c0800000000000000
+      internalID: -4380103735444607242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_169
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1204
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfee21149f3269c0800000000000000
+      internalID: -3935513219192393782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_170
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 1204
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7808997e8ec548030800000000000000
+      internalID: 3496021366134112391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_171
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 1204
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403adee124d28e2c0800000000000000
+      internalID: -4402218873744678140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_172
+      rect:
+        serializedVersion: 2
+        x: 2653
+        y: 1192
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e23871e0ac5d050800000000000000
+      internalID: 5824783854946430603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_173
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1181
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd3baa6010ca6570800000000000000
+      internalID: 8460786026710515156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_174
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 1187
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04af19d307d1a400800000000000000
+      internalID: 333784258929730571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_175
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 1187
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986d282e93abfb280800000000000000
+      internalID: -9025290370451057015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_176
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1167
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd803f675746b980800000000000000
+      internalID: -8523546803898905163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_177
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1167
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cda29eb93c73240800000000000000
+      internalID: 4771497404621577235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_178
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1168
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c66c45109b201f80800000000000000
+      internalID: -8137956628825872702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_179
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1164
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: face9169397a90e40800000000000000
+      internalID: 5623209862069087407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_180
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1167
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894ad62ecf5379720800000000000000
+      internalID: 2852808249209365656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_181
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1151
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8952cde7d892cf500800000000000000
+      internalID: 431265352016209304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_182
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 1147
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b58096ef2b496dc0800000000000000
+      internalID: -3645299754275928651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_183
+      rect:
+        serializedVersion: 2
+        x: 2693
+        y: 1147
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce423220dc1a1e010800000000000000
+      internalID: 1216431276242969836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_184
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1109
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1ec502c72dce430800000000000000
+      internalID: 3813654415036703140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_185
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1118
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12a63c75828152c0800000000000000
+      internalID: -4444627847411752417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_186
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 1122
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb41b1f2b4010cd0800000000000000
+      internalID: -2593786743783076880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_187
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 1122
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7697f4b21ca533de0800000000000000
+      internalID: -1354639277206570649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_188
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 1109
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fc378fef4e18b00800000000000000
+      internalID: 829195590154047372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plan2_189
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1118
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f36dd75d1edf970800000000000000
+      internalID: 8790430354752552828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Plan2_0: 8009709468034046896
+      Plan2_1: -737509125253044472
+      Plan2_10: 7653508686618923406
+      Plan2_100: 127807667118237527
+      Plan2_101: 2308180485347308282
+      Plan2_102: -7407178808976330567
+      Plan2_103: -5437870362593695913
+      Plan2_104: -415958913614526312
+      Plan2_105: -6478277821346715137
+      Plan2_106: 2028487449307285026
+      Plan2_107: -2225130792666276957
+      Plan2_108: -4105635783046493215
+      Plan2_109: -4061546066055634906
+      Plan2_11: 8538768810692509973
+      Plan2_110: -4127832562572933103
+      Plan2_111: -4264792779761184233
+      Plan2_112: -1030290532138271522
+      Plan2_113: 8543123885568299414
+      Plan2_114: 2694175071489709175
+      Plan2_115: 369884869086998255
+      Plan2_116: 6793893710964189387
+      Plan2_117: 7801416503762516250
+      Plan2_118: -2250169335842118809
+      Plan2_119: -4304649114150240698
+      Plan2_12: -8828293810712304209
+      Plan2_120: 100656345360362701
+      Plan2_121: -4280671769077156835
+      Plan2_122: -1231671929961541476
+      Plan2_123: 7650607159121048658
+      Plan2_124: 7154040674432062309
+      Plan2_125: 3783406784896393814
+      Plan2_126: 6397237122648781000
+      Plan2_127: -7897249253687038530
+      Plan2_128: 373570565641022391
+      Plan2_129: -3570779729598849917
+      Plan2_13: -6529739287453096094
+      Plan2_130: -8788398226267786060
+      Plan2_131: 382624935315309089
+      Plan2_132: -4709718716552043393
+      Plan2_133: -4770080560045268758
+      Plan2_134: -6683714522558505545
+      Plan2_135: -4122559646802086103
+      Plan2_136: 6023340158809353329
+      Plan2_137: 7632080225549991618
+      Plan2_138: 360537989335977012
+      Plan2_139: -3899694574084336398
+      Plan2_14: -2815932648750510751
+      Plan2_140: -6108851832484891774
+      Plan2_141: -618145835656619100
+      Plan2_142: -7076053497495069441
+      Plan2_143: -2126955286104147494
+      Plan2_144: -2705904142925719011
+      Plan2_145: 8032671857898013610
+      Plan2_146: -6685776823038612256
+      Plan2_147: -2883628691643336497
+      Plan2_148: -3181504465528703723
+      Plan2_149: -5341381385251031519
+      Plan2_15: -3298278033402029900
+      Plan2_150: -106634685377198196
+      Plan2_151: -4407290850298866250
+      Plan2_152: -450087994108924898
+      Plan2_153: 3906844346975384378
+      Plan2_154: -5139775612276233428
+      Plan2_155: 1143025154792195107
+      Plan2_156: -7297856756676977717
+      Plan2_157: -6941818419638992266
+      Plan2_158: 1620148803876581616
+      Plan2_159: 7162576685343670536
+      Plan2_16: -7299265952282334719
+      Plan2_160: -999931299861184287
+      Plan2_161: -5417015857698891898
+      Plan2_162: 1378236197661008842
+      Plan2_163: 1805773303829445508
+      Plan2_164: 7469946373053270325
+      Plan2_165: 2291247804968062755
+      Plan2_166: -172012990370895910
+      Plan2_167: 277052935255058967
+      Plan2_168: -4380103735444607242
+      Plan2_169: -3935513219192393782
+      Plan2_17: -8264115388798625101
+      Plan2_170: 3496021366134112391
+      Plan2_171: -4402218873744678140
+      Plan2_172: 5824783854946430603
+      Plan2_173: 8460786026710515156
+      Plan2_174: 333784258929730571
+      Plan2_175: -9025290370451057015
+      Plan2_176: -8523546803898905163
+      Plan2_177: 4771497404621577235
+      Plan2_178: -8137956628825872702
+      Plan2_179: 5623209862069087407
+      Plan2_18: 1540923729113765356
+      Plan2_180: 2852808249209365656
+      Plan2_181: 431265352016209304
+      Plan2_182: -3645299754275928651
+      Plan2_183: 1216431276242969836
+      Plan2_184: 3813654415036703140
+      Plan2_185: -4444627847411752417
+      Plan2_186: -2593786743783076880
+      Plan2_187: -1354639277206570649
+      Plan2_188: 829195590154047372
+      Plan2_189: 8790430354752552828
+      Plan2_19: -2732173925499791112
+      Plan2_2: 2215479443088447433
+      Plan2_20: -1904579078848442155
+      Plan2_21: 5866380648816442376
+      Plan2_22: -2973786084955790633
+      Plan2_23: 6957789668355501066
+      Plan2_24: -5167319857297363686
+      Plan2_25: 4251254323656651964
+      Plan2_26: 1511457381961421235
+      Plan2_27: -7837924383781250492
+      Plan2_28: -4577610769218319926
+      Plan2_29: -2996025773095636163
+      Plan2_3: 6709754492619735277
+      Plan2_30: -412692860291978599
+      Plan2_31: 4201714200954383028
+      Plan2_32: 763510191617766337
+      Plan2_33: -4018552109602217244
+      Plan2_34: 2665090283498428730
+      Plan2_35: -1412968067874927472
+      Plan2_36: 2830238476210978036
+      Plan2_37: -7872476903607584225
+      Plan2_38: -3946654931720637602
+      Plan2_39: 2904182862499698652
+      Plan2_4: -3387163277505864965
+      Plan2_40: 7209131219208247220
+      Plan2_41: 1663515917349228291
+      Plan2_42: -3159377685641937296
+      Plan2_43: -2754270522395243175
+      Plan2_44: 645494972707401668
+      Plan2_45: 6315348175567655207
+      Plan2_46: -116839406452520158
+      Plan2_47: -157386305465686152
+      Plan2_48: 371221383591199375
+      Plan2_49: -856220211376020445
+      Plan2_5: 8100762947336928795
+      Plan2_50: 7939179449066706879
+      Plan2_51: 6810792158313225707
+      Plan2_52: 9145855046584045756
+      Plan2_53: 3391648639597060578
+      Plan2_54: 3789696831500796138
+      Plan2_55: -1374019771097969333
+      Plan2_56: -2715057348246658598
+      Plan2_57: -5722263487455402216
+      Plan2_58: 7474663261362886764
+      Plan2_59: -7315571326448511901
+      Plan2_6: -5677597197518210291
+      Plan2_60: 2731474181003058711
+      Plan2_61: 3402417708533622434
+      Plan2_62: 1141880889200225900
+      Plan2_63: -7573653306322513036
+      Plan2_64: 4771292095672190790
+      Plan2_65: -7288123426145358121
+      Plan2_66: -7161609916193329346
+      Plan2_67: 3158053444744319355
+      Plan2_68: 1358653578377992884
+      Plan2_69: 6186590286880167287
+      Plan2_7: 3573139892952651644
+      Plan2_70: 6167959429426636309
+      Plan2_71: -6041836706039058731
+      Plan2_72: 6897650830601435538
+      Plan2_73: 7677495659083269186
+      Plan2_74: 7999970854603564398
+      Plan2_75: 837809344639126639
+      Plan2_76: 7463315987940267360
+      Plan2_77: 1114605690455341718
+      Plan2_78: -2987216325889163453
+      Plan2_79: -7824375787722898243
+      Plan2_8: -9153597732825207316
+      Plan2_80: -4601873614599363394
+      Plan2_81: 1396628133727379277
+      Plan2_82: 9131774917897274867
+      Plan2_83: 3241850985575997347
+      Plan2_84: 6446648286830318937
+      Plan2_85: -9185903063942927498
+      Plan2_86: -2031394377555999037
+      Plan2_87: 5359146966722348116
+      Plan2_88: -1668337129749715822
+      Plan2_89: -8345871660747956267
+      Plan2_9: -6254459584658284691
+      Plan2_90: -5273430505886842309
+      Plan2_91: -5508704294442979501
+      Plan2_92: -3137810088525394043
+      Plan2_93: 5545602955801420841
+      Plan2_94: -3795056662056264675
+      Plan2_95: 5077071402537061445
+      Plan2_96: -1416159824232343278
+      Plan2_97: 5590167596230231405
+      Plan2_98: -2731388039871303474
+      Plan2_99: -8610764584683740338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

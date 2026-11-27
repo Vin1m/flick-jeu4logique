@@ -1,0 +1,701 @@
+fileFormatVersion: 2
+guid: 60dd2b28f543a0d4781d098fe83d354b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8736160271146596529
+    second: Course_0
+  - first:
+      213: -3923682263798100858
+    second: Course_1
+  - first:
+      213: -7739433917758060471
+    second: Course_2
+  - first:
+      213: -2211078441065972621
+    second: Course_3
+  - first:
+      213: -8871689560714269437
+    second: Course_4
+  - first:
+      213: 2959768974956312958
+    second: Course_5
+  - first:
+      213: -2789429946256705483
+    second: Course_6
+  - first:
+      213: 8137046621552674199
+    second: Course_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PersoAnim0000
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 348
+        width: 121
+        height: 154
+      alignment: 9
+      pivot: {x: 0.49421486, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439c9b433d1c6c449a52ef5bc9517144
+      internalID: -37307354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0001
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 348
+        width: 121
+        height: 154
+      alignment: 9
+      pivot: {x: 0.49421486, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 013147c2bf4366440827f20e3c86ada3
+      internalID: 1900230432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0002
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 348
+        width: 121
+        height: 154
+      alignment: 9
+      pivot: {x: 0.49421486, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d09abcc5665cd240a9b75df8078a060
+      internalID: 1872203464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0003
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 349
+        width: 104
+        height: 153
+      alignment: 9
+      pivot: {x: 0.47884613, y: 0.6362745}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e8aa119511cfc429c11ba304f6a7d2
+      internalID: 1037502361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0004
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 349
+        width: 104
+        height: 153
+      alignment: 9
+      pivot: {x: 0.47884613, y: 0.6362745}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db85d54933cca79419881f82fabeafb9
+      internalID: 94410808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0005
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 349
+        width: 104
+        height: 153
+      alignment: 9
+      pivot: {x: 0.47884613, y: 0.6362745}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938ae4badeb331145864d94343eb086e
+      internalID: 964250173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0006
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 350
+        width: 135
+        height: 152
+      alignment: 9
+      pivot: {x: 0.44296294, y: 0.62072366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 322412e42195dce40902b151b6c50c65
+      internalID: -1920548698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0007
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 350
+        width: 135
+        height: 152
+      alignment: 9
+      pivot: {x: 0.44296294, y: 0.62072366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938ea31e5e9cbc04f8ecc2578e2463d7
+      internalID: 655305387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0008
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 350
+        width: 135
+        height: 152
+      alignment: 9
+      pivot: {x: 0.44296294, y: 0.62072366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5873b13a030244478caa802ba08c42f
+      internalID: -335946728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0009
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 356
+        width: 74
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5108108, y: 0.6256849}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5bfdb5f807f54044931f7b0f3d184af
+      internalID: 62582193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0010
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 356
+        width: 74
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5108108, y: 0.6256849}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b59b5d21f589ccd4a96560648b3aa710
+      internalID: -1499370838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0011
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 356
+        width: 74
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5108108, y: 0.6256849}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d09253f22e2fbf4894d2fa3c7afafac
+      internalID: -301674359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0012
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 192
+        width: 84
+        height: 154
+      alignment: 9
+      pivot: {x: 0.56904763, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 109c9763fc98c234da1ae68228848eef
+      internalID: -1174233207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0013
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 192
+        width: 84
+        height: 154
+      alignment: 9
+      pivot: {x: 0.56904763, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc714af0dc8427443b31b219fd4c421f
+      internalID: -1186106018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0014
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 192
+        width: 84
+        height: 154
+      alignment: 9
+      pivot: {x: 0.56904763, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84f543b9e2e7646419892dcd11fd3dfd
+      internalID: -1089067710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0015
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 191
+        width: 94
+        height: 155
+      alignment: 9
+      pivot: {x: 0.48723403, y: 0.6280645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d21f77866fd37c458368f3e58287d96
+      internalID: 2106638137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0016
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 191
+        width: 94
+        height: 155
+      alignment: 9
+      pivot: {x: 0.48723403, y: 0.6280645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 779800cb4411da84d86e7955605f5baf
+      internalID: 1715666480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0017
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 191
+        width: 94
+        height: 155
+      alignment: 9
+      pivot: {x: 0.48723403, y: 0.6280645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b571c83894f3f0443b66e269155ca201
+      internalID: 30936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0018
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 114
+        height: 154
+      alignment: 9
+      pivot: {x: 0.48070174, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed0c11afca82bd488359b221359ded7
+      internalID: 1443429628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0019
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 114
+        height: 154
+      alignment: 9
+      pivot: {x: 0.48070174, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7eb7968baf5a5b45b13c785187c86d6
+      internalID: -1150002255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0020
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 114
+        height: 154
+      alignment: 9
+      pivot: {x: 0.48070174, y: 0.63214284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b86006250019714383476349c965e82
+      internalID: 1066168329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0021
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 195
+        width: 106
+        height: 151
+      alignment: 9
+      pivot: {x: 0.48867923, y: 0.64470196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ddc0a209061b2541bcdfeeef248cb4b
+      internalID: 1305700454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0022
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 195
+        width: 106
+        height: 151
+      alignment: 9
+      pivot: {x: 0.48867923, y: 0.64470196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b5664772149ab4c91a8af2e1fde310
+      internalID: -857851799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAnim0023
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 195
+        width: 106
+        height: 151
+      alignment: 9
+      pivot: {x: 0.48867923, y: 0.64470196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3daad6ee752ba0847873e3906188ce09
+      internalID: -837035091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c062fd876399e3f448c02510ff29391d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Course_0: -8736160271146596529
+      Course_1: -3923682263798100858
+      Course_2: -7739433917758060471
+      Course_3: -2211078441065972621
+      Course_4: -8871689560714269437
+      Course_5: 2959768974956312958
+      Course_6: -2789429946256705483
+      Course_7: 8137046621552674199
+      PersoAnim0000: -37307354
+      PersoAnim0001: 1900230432
+      PersoAnim0002: 1872203464
+      PersoAnim0003: 1037502361
+      PersoAnim0004: 94410808
+      PersoAnim0005: 964250173
+      PersoAnim0006: -1920548698
+      PersoAnim0007: 655305387
+      PersoAnim0008: -335946728
+      PersoAnim0009: 62582193
+      PersoAnim0010: -1499370838
+      PersoAnim0011: -301674359
+      PersoAnim0012: -1174233207
+      PersoAnim0013: -1186106018
+      PersoAnim0014: -1089067710
+      PersoAnim0015: 2106638137
+      PersoAnim0016: 1715666480
+      PersoAnim0017: 30936
+      PersoAnim0018: 1443429628
+      PersoAnim0019: -1150002255
+      PersoAnim0020: 1066168329
+      PersoAnim0021: 1305700454
+      PersoAnim0022: -857851799
+      PersoAnim0023: -837035091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

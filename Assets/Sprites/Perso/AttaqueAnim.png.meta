@@ -1,0 +1,555 @@
+fileFormatVersion: 2
+guid: 9a6ff017df9eb8f428812a5c112f69ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7320851116975282292
+    second: AttaqueAnim_0
+  - first:
+      213: -6781398002839372380
+    second: AttaqueAnim_1
+  - first:
+      213: -4799509830457190810
+    second: AttaqueAnim_2
+  - first:
+      213: 2828335422363600456
+    second: AttaqueAnim_3
+  - first:
+      213: -440367742740173050
+    second: AttaqueAnim_4
+  - first:
+      213: 4827923796889430700
+    second: AttaqueAnim_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PersoAttaque0000
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 352
+        width: 100
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5025, y: 0.6259615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c7a924fb70d62c4b8070acd5fa78ca8
+      internalID: -1660205140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0001
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 352
+        width: 100
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5025, y: 0.6259615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9ed2bbbcd253c418c276089eaf4d52
+      internalID: -1084135290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0002
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 352
+        width: 100
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5025, y: 0.6259615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de031f63b6d84b242aef38a471f441b7
+      internalID: 1567556591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0003
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 354
+        width: 148
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5557432, y: 0.60811687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ddbd2196dd52d948905f64599a04e91
+      internalID: 1839802004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0004
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 354
+        width: 148
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5557432, y: 0.60811687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48bfdf01b6311804994188739de79304
+      internalID: 1222364443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0005
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 354
+        width: 148
+        height: 154
+      alignment: 9
+      pivot: {x: 0.5557432, y: 0.60811687}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e5f9e8d5a3a2a428d0f6f46b33bc31
+      internalID: 1085139312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0006
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 350
+        width: 139
+        height: 158
+      alignment: 9
+      pivot: {x: 0.37589929, y: 0.54208857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e1fb621caede7540a0130229ae9bf78
+      internalID: 1382929056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0007
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 350
+        width: 139
+        height: 158
+      alignment: 9
+      pivot: {x: 0.37589929, y: 0.54208857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aabf9c576cebb9c48b0baed43b0ea5d0
+      internalID: 1514262799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0008
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 350
+        width: 139
+        height: 158
+      alignment: 9
+      pivot: {x: 0.37589929, y: 0.54208857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54340cf8fb99dba4b9da425b54b7c252
+      internalID: -620974628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0009
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 201
+        width: 171
+        height: 145
+      alignment: 9
+      pivot: {x: 0.50438595, y: 0.5493103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5287c72ddeee2247b98f15fa2cc0844
+      internalID: -289678194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0010
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 201
+        width: 171
+        height: 145
+      alignment: 9
+      pivot: {x: 0.50438595, y: 0.5493103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3efd635191e3634685a421a222adfa8
+      internalID: -597583314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0011
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 201
+        width: 171
+        height: 145
+      alignment: 9
+      pivot: {x: 0.50438595, y: 0.5493103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa578fcfeb92701428f3aac0dc9927ef
+      internalID: 1305142747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0012
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 184
+        width: 88
+        height: 162
+      alignment: 9
+      pivot: {x: 0.4346591, y: 0.55956787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da247295afcfba242bc94982fc71c121
+      internalID: 481488814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0013
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 184
+        width: 88
+        height: 162
+      alignment: 9
+      pivot: {x: 0.4346591, y: 0.55956787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e56e7c351f7affa4d82e7f0ac8dbd0d2
+      internalID: -1376359550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0014
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 184
+        width: 88
+        height: 162
+      alignment: 9
+      pivot: {x: 0.4346591, y: 0.55956787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bca95a6b6301ab46968d3785cf2f499
+      internalID: 1366367461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0015
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 200
+        width: 116
+        height: 146
+      alignment: 9
+      pivot: {x: 0.47629312, y: 0.6688356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f710c96fbc02e40b1cba678d1400c0
+      internalID: -498823820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0016
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 200
+        width: 116
+        height: 146
+      alignment: 9
+      pivot: {x: 0.47629312, y: 0.6688356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee5d338f4cd49c48b1564fe88fdd849
+      internalID: 933612889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersoAttaque0017
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 200
+        width: 116
+        height: 146
+      alignment: 9
+      pivot: {x: 0.47629312, y: 0.6688356}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5671a98a283433f43a9a8640a1ca3fbf
+      internalID: 639722638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f1d15cc8fce6c264d8fec7c115cb2ba0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AttaqueAnim_0: -7320851116975282292
+      AttaqueAnim_1: -6781398002839372380
+      AttaqueAnim_2: -4799509830457190810
+      AttaqueAnim_3: 2828335422363600456
+      AttaqueAnim_4: -440367742740173050
+      AttaqueAnim_5: 4827923796889430700
+      PersoAttaque0000: -1660205140
+      PersoAttaque0001: -1084135290
+      PersoAttaque0002: 1567556591
+      PersoAttaque0003: 1839802004
+      PersoAttaque0004: 1222364443
+      PersoAttaque0005: 1085139312
+      PersoAttaque0006: 1382929056
+      PersoAttaque0007: 1514262799
+      PersoAttaque0008: -620974628
+      PersoAttaque0009: -289678194
+      PersoAttaque0010: -597583314
+      PersoAttaque0011: 1305142747
+      PersoAttaque0012: 481488814
+      PersoAttaque0013: -1376359550
+      PersoAttaque0014: 1366367461
+      PersoAttaque0015: -498823820
+      PersoAttaque0016: 933612889
+      PersoAttaque0017: 639722638
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

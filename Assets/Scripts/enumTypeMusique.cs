@@ -1,0 +1,1 @@
+public enum TypeMusique { MusiqueBase = 0, MusiqueEvenA = 1, MusiqueEvenB = 2 } // Enum pour différencier les types de musiques (pour les controller séparément)

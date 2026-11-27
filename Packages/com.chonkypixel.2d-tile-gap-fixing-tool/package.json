@@ -1,0 +1,21 @@
+{
+  "name": "com.chonkypixel.2d-tile-gap-fixing-tool",
+  "displayName": "2D Tile Gap Fixing Tool",
+  "version": "1.1.0",
+  "unity": "6000.0",
+  "description": "This editor extension allows the user to update tile sheets to eliminate the cause of gaps between tiles. Gaps occur due to the rendering engine looking at pixels outside the edges of the tiles in the tilesheet. This tool surrounds each tile with a ring of pixels that match the pixels on the edges of the tile itself.",
+  "type": "tool",
+  "keywords": [
+    "Tile",
+    "Tile Gap",
+    "Fixing Tool",
+    "Editor",
+    "Tool",
+	"2D"
+  ],
+  "author": {
+    "name": "Ben Dunkley",
+    "email": "chonkyfb@chemica.co.uk"
+  },
+  "unityRelease": "32f1"
+}

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="EnnemiAnimFinal.png">
+	<!-- Created with Adobe Animate version 24.0.13.5 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Occurrence Ennemi 10000" x="4" y="4" width="118" height="191" pivotX="109.95" pivotY="-2.65" frameX="-20" frameY="-2" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10001" x="126" y="4" width="120" height="192" frameX="-20" frameY="-2" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10002" x="250" y="4" width="123" height="192" frameX="-20" frameY="-2" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10003" x="377" y="4" width="125" height="192" frameX="-20" frameY="-2" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10004" x="506" y="4" width="127" height="193" frameX="-20" frameY="-1" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10005" x="637" y="4" width="130" height="193" frameX="-19" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10006" x="771" y="4" width="135" height="191" frameX="-15" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10007" x="4" y="201" width="124" height="188" frameX="-20" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10008" x="132" y="201" width="116" height="185" frameX="-20" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10009" x="252" y="201" width="107" height="185" frameX="-20" frameY="-1" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10010" x="363" y="201" width="97" height="188" frameX="-20" frameY="-1" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10011" x="464" y="201" width="101" height="189" frameX="-16" frameY="-2" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10012" x="569" y="201" width="106" height="192" frameX="-11" frameY="-2" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10013" x="679" y="201" width="97" height="192" frameX="-20" frameY="-1" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10014" x="780" y="201" width="97" height="193" frameX="-20" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10015" x="881" y="201" width="102" height="193" frameX="-16" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10016" x="4" y="398" width="115" height="194" frameX="-10" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10017" x="123" y="398" width="127" height="194" frameX="-5" frameY="0" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10018" x="254" y="398" width="138" height="193" frameX="0" frameY="-1" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10019" x="396" y="398" width="119" height="192" frameX="-14" frameY="-1" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10020" x="519" y="398" width="116" height="189" frameX="-11" frameY="-1" frameWidth="150" frameHeight="194"/>
+	<SubTexture name="Occurrence Ennemi 10021" x="639" y="398" width="113" height="184" frameX="-9" frameY="-1" frameWidth="150" frameHeight="194"/>
+</TextureAtlas>
